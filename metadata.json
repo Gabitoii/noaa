@@ -1,0 +1,6 @@
+{
+  "name": "Academia Ateneu da Comunicação",
+  "description": "Página oficial da Academia Ateneu da Comunicação — Instituição de Ensino e Formação em Comunicação em Maputo, Moçambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
