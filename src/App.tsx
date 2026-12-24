@@ -31,13 +31,13 @@ import { Header } from './components/Header';
 import { AcousticDivider, DiamondRule } from './components/Ornaments';
 import { EnrollmentForm } from './components/EnrollmentForm';
 import {
+  CertificateVerificationView,
   CourseDetailModal,
   EnrollmentModal,
   InstitutionalCardModal,
   PhotoLightboxModal,
+  QrCodesPanel,
 } from './components/Modals';
-import { CertificateVerificationView } from './components/CertificateVerificationView';
-import { QrCodesPanel } from './components/QrCodesPanel';
 
 type AppView =
   | { kind: 'home' }
